@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title th:text="${title}">Spring MVC</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+
+</head>
+
+<body>
+
+<h1 th:text="${title}"></h1>
+
+<p th:text="${message}"></p>
+
+<a href="/about">Go to About Page</a>
+
+</body>
+
+</html>
